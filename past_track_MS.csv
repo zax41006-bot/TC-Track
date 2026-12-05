@@ -1,2 +1,3 @@
 datetime,lat,lng,intensity,wind,minimum central pressure,type
-05/12/2026 23:00,12.5,112.1,TD,45,1010,current
+05/12/2026 23:00,12.5,112.1,TD,45,1010,past
+06/12/2026 02:00,13.2,111.8,TD,45,1008,current
