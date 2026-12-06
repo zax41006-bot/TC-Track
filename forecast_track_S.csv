@@ -1,9 +1,5 @@
 ﻿f_time,lat,lng,intensity,wind,minimum central pressure,type
-6hr,15.0,110.5,TS,65,1005,forecast
-12hr,16.0,110.0,TS,65,1005,forecast
-18hr,17.0,109.5,TD,55,1008,forecast
-24hr,18.0,109.5,TD,45,1010,forecast
-30hr,19.0,110.0,TD,45,1010,forecast
-36hr,20.0,110.5,LPA,35,1010,forecast
-42hr,21.0,111.0,LPA,30,1010,forecast
-48hr,22.0,111.5,LPA,30,1010,forecast
+6hr,15.5,110.6,TD,55,1008,forecast
+12hr,16.5,110.2,TD,55,1008,forecast
+18hr,17.5,110.0,TD,45,1010,forecast
+24hr,18.5,110.5,LPA,40,1010,forecast
