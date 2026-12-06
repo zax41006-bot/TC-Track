@@ -1,4 +1,5 @@
 datetime,lat,lng,intensity,wind,minimum central pressure,type
 06/12/2026 11:00,13.9,111.6,TD,55,1008,past
 06/12/2026 14:00,14.1,111.2,TS,65,1005,past
-06/12/2026 17:00,14.8,111.1,TS,65,1005,current
+06/12/2026 17:00,14.8,111.1,TS,65,1005,past
+06/12/2026 20:00,14.9,111.0,TD,55,1008,current
